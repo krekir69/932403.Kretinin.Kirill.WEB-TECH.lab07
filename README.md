@@ -26,4 +26,4 @@
 4. `npm start` (или `node server.js`) для запуска сервера.
 
 # Мое решение:
-<img src="932403.Kretinin.Kirill.WEB-TECH.lab07/images/image1.png" alt="GET запрос с пагинацией и поиском" width="800">
+<img src="images/image1.png" alt="GET запрос с пагинацией и поиском" width="800">
