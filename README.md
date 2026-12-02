@@ -26,6 +26,4 @@
 4. `npm start` (или `node server.js`) для запуска сервера.
 
 # Мое решение:
-*(Замените эти изображения на свои скриншоты работы API, например, из Postman или Thunder Client)*
 <img src="images/image1.png" alt="GET запрос с пагинацией и поиском" width="800">
-<img src="images/image2.png" alt="POST, PUT и DELETE запросы" width="800">
